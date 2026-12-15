@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its release data, please cite it as below."
+title: "idx-uma-forecasting: code for forecasting and capacity-constrained alerting of Unusual Market Activity on the Indonesia Stock Exchange"
+type: software
+license: MIT
+repository-code: "https://github.com/Redoqx/idx-uma-forecasting"
+authors:
+  - given-names: Ridho
+    family-names: Liwardana
+    affiliation: Institut Teknologi Sepuluh Nopember
+    orcid: "https://orcid.org/0009-0001-4060-7259"
+  - given-names: Azel Rizki
+    family-names: Nasution
+    affiliation: Institut Teknologi Sepuluh Nopember
+  - given-names: Muhammad Aldi
+    family-names: Firmansyah
+    affiliation: Institut Teknologi Sepuluh Nopember
+    orcid: "https://orcid.org/0009-0008-0708-1292"
+  - given-names: Darlis
+    family-names: Herumurti
+    affiliation: Institut Teknologi Sepuluh Nopember
+    orcid: "https://orcid.org/0000-0001-5865-796X"
+  - given-names: Hadziq
+    family-names: Fabroyir
+    affiliation: Institut Teknologi Sepuluh Nopember
+    orcid: "https://orcid.org/0000-0002-2529-1962"
+keywords:
+  - unusual market activity
+  - Indonesia Stock Exchange
+  - rare-event forecasting
+  - alert budget

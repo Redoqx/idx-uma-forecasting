@@ -69,7 +69,7 @@ The repository holds code only. Data and outputs are attached to the GitHub rele
 | `uma_run_penelitian_revisi_giga_v1.zip` | `hasil_eksperimen/` | Frozen run: configs, predictions, the 27 final models, bootstrap outputs, SHA-256 manifest |
 | `uma_analisis_tambahan_20261208.zip` | `hasil_eksperimen/` | Outputs of the post hoc analyses |
 | `uma_data_label_kohort.zip` | `baseline_p09/data_expanded/` | Cohort list, UMA archive and episodes, session calendar, coverage, download failures |
-| `uma_holdout_dan_revisi_20261215.zip` | repository root | Holdout scores and results, announcement archive snapshot, logs; revision analysis outputs |
+| `uma_holdout_dan_revisi_20261215.zip` | repository root | Holdout scores and results, announcement lists (factual fields only), logs; revision analysis outputs |
 
 ```bash
 sha256sum -c SHA256SUMS.txt
@@ -179,4 +179,8 @@ deviation was recorded before any B score was computed; see `PENYIMPANGAN_PROTOK
 
 ## 9. License and citation
 
-To be decided by the authors before publication.
+- **Code:** MIT License (`LICENSE`).
+- **Release data and results:** CC BY 4.0 (`LICENSE-DATA.md`). This does not cover the
+  third-party sources (IDX announcements, Yahoo Finance prices).
+- **Citation:** see `CITATION.cff` or the Zenodo record linked from this repository. The paper
+  citation will be added after publication.
