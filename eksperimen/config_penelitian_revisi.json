@@ -1,0 +1,29 @@
+{
+  "name": "penelitian_uma_revisi_20261108",
+  "mode": "retrospective",
+  "protocol_version": "UMA_REVISI_V1_20261108",
+  "protocol_amendment": "../proposal/REVISI_PROTOKOL_20261108.md",
+  "authorization": {
+    "date": "2026-11-08",
+    "source": "Instruksi pemilik penelitian dalam percakapan: gunakan rentang tahun data yang tersedia bila periode proposal awal tidak lengkap.",
+    "reason": "Menuntaskan studi dengan data nyata yang tersedia; tidak menunggu kelengkapan histori 2020-2023.",
+    "original_proposal_preserved": true
+  },
+  "panel": "../baseline_p09/data_expanded/processed/panel_with_splits.csv",
+  "calendar": "../baseline_p09/data_expanded/processed/observed_sessions.csv",
+  "splits": {"train": ["2024-01-01", "2024-12-31"], "validation": ["2025-01-01", "2025-06-30"], "test": ["2025-07-01", "2026-09-30"]},
+  "folds": [["2024-01-01", "2024-06-30", "2024-07-01", "2024-09-30"], ["2024-01-01", "2024-09-30", "2024-10-01", "2024-12-31"]],
+  "horizons": [3, 1, 5], "primary_horizon": 3,
+  "seeds": [42, 123, 2026], "configurations_per_family": 30,
+  "bootstrap_repeats": 2000, "block_lengths": [20, 10, 40],
+  "fpr_cap": 0.05, "minimum_delta_ap": 0.02,
+  "minimum_test_episodes": 50, "minimum_positive_blocks": 10,
+  "precision_ci_total_width_target": 0.04,
+  "n_jobs": 4, "xgb_device": "cpu", "test_previously_exposed": true,
+  "limitations": [
+    "Protokol penelitian direvisi atas izin pemilik pada 8 November 2026 untuk memakai periode data yang tersedia.",
+    "Test Juli 2025-September 2026 pernah dianalisis pada P09; studi lanjutan bersifat retrospektif/eksploratif, bukan pengujian independen baru.",
+    "Cohort perusahaan yang masih tercatat belum merekonstruksi delisting historis; prevalensi bukan estimasi seluruh pasar IDX.",
+    "Timestamp publikasi, kalender resmi dan harga point-in-time belum diaudit independen."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "as_of_date": "2026-10-17",
+  "archive_start": "2026-04-01",
+  "market_start": "2026-03-01",
+  "sample_size": 50,
+  "history_sessions": 60,
+  "post_sessions": 10,
+  "lookback_sessions": 20,
+  "horizons": [1, 3, 5],
+  "episode_gap_sessions": 20,
+  "cooldown_sessions": 20,
+  "minimum_mature_usable_events": 30,
+  "historical_coverage_threshold_strictly_greater_than": 0.90,
+  "minimum_ticker_mapping_fraction": 0.50,
+  "network_workers": 3
+}

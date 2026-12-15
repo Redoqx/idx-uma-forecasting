@@ -1,0 +1,73 @@
+{
+  "version": "P09_RETROSPECTIVE_V2",
+  "date": "2026-10-31",
+  "purpose": "Implementasi baseline P09 pada data nyata; bukan pengujian konfirmatori H1 Proposal V1.",
+  "original_proposal_unchanged": true,
+  "splits": {
+    "train": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "validation": [
+      "2025-01-01",
+      "2025-06-30"
+    ],
+    "test": [
+      "2025-07-01",
+      "2026-09-30"
+    ]
+  },
+  "horizons": [
+    1,
+    3,
+    5
+  ],
+  "primary_horizon": 3,
+  "selection": {
+    "source": "Current official IDX company profiles",
+    "listing_before": "2024-01-01",
+    "tickers": 200,
+    "seed": 42,
+    "method": "uniform without replacement from sorted ticker list; no UMA labels used",
+    "replace_failed_downloads": false
+  },
+  "source_archive": "Original laptop snapshot proposal_audit_20261023/all_records.json; 1169 announcements",
+  "market_start": "2023-10-01",
+  "market_end_inclusive": "2026-09-30",
+  "label_lookback_sessions": 20,
+  "cooldown_sessions": 20,
+  "feature_lookback_sessions": 20,
+  "candidate_budget_per_family": 2,
+  "selection_seed": 42,
+  "final_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "folds": [
+    [
+      "2024-01-01",
+      "2024-06-30",
+      "2024-07-01",
+      "2024-09-30"
+    ],
+    [
+      "2024-01-01",
+      "2024-09-30",
+      "2024-10-01",
+      "2024-12-31"
+    ]
+  ],
+  "primary_metric": "Average Precision",
+  "threshold": "validation max recall at FPR <= 0.05; ties lower FPR then higher threshold",
+  "uncertainty": "2000 paired calendar-block bootstrap resamples; boundaries adjusted to avoid splitting positive episodes",
+  "limitations": [
+    "Surviving-company cohort: current list does not recover historically delisted companies.",
+    "Public current historical prices are not an audited point-in-time vintage.",
+    "Observed IHSG calendar is not independently reconciled to official exchange sessions.",
+    "Announcement dates are not first-publication timestamp audit.",
+    "Archive consistency is not an independent proof of complete historical negatives.",
+    "Cohort prevalence is not prevalence of all IDX stocks.",
+    "Two candidates are P09 budget, not 30-configuration P10/final proposal search."
+  ]
+}

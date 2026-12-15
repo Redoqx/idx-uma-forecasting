@@ -1,0 +1,18 @@
+{
+  "name": "proposal_v1",
+  "mode": "proposal",
+  "panel": "../data/proposal_panel.csv",
+  "calendar": "../data/proposal_sessions.csv",
+  "audit_evidence": "../data/audit_proposal.json",
+  "splits": {"train": ["2020-01-01", "2023-12-31"], "validation": ["2024-01-01", "2024-12-31"], "test": ["2025-01-01", "2026-09-30"]},
+  "folds": [["2020-01-01", "2020-12-31", "2021-01-01", "2021-12-31"], ["2020-01-01", "2021-12-31", "2022-01-01", "2022-12-31"], ["2020-01-01", "2022-12-31", "2023-01-01", "2023-12-31"]],
+  "horizons": [3, 1, 5], "primary_horizon": 3,
+  "seeds": [42, 123, 2026], "configurations_per_family": 30,
+  "bootstrap_repeats": 2000, "block_lengths": [20, 10, 40],
+  "fpr_cap": 0.05, "minimum_delta_ap": 0.02,
+  "minimum_test_episodes": 50, "minimum_positive_blocks": 10,
+  "precision_ci_total_width_target": 0.04,
+  "n_jobs": 4, "xgb_device": "cpu",
+  "test_previously_exposed": true,
+  "limitations": ["Test 2025-September 2026 overlaps the observed P09 test. Completing historical training data alone cannot make this test independent."]
+}
